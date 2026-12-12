@@ -26,10 +26,10 @@ Guide: Prof. AshaRani Patil.
 - [x] ESM-2 650M embedding extraction (Google Colab T4 GPU)
 - [x] Model development: baseline MLP and ontology-aware MLP
 - [x] First evaluation (Fmax, AUPR, hierarchy violations)
-- [ ] **Validate results** (stricter split, experimental-only labels, per-ontology violation metric)
-- [ ] Hyper-parameter tuning, rare-term analysis, ablations
-- [ ] Streamlit app (`streamlit_app/`) and prediction history
-- [ ] Final report
+- [x] **Validate results** (stricter split, experimental-only labels, per-ontology violation metric)
+- [x] Hyper-parameter tuning, rare-term analysis, ablations
+- [x] Streamlit app (`streamlit_app/`) and prediction history
+- [x] Final report
 
 ## Pipeline at a glance
 
